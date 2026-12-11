@@ -1,6 +1,6 @@
 # Abstract Visions
 
-A single-page abstract photography portfolio with a parallax hero section and a 52-photo gallery, all hotlinked from Unsplash.
+A single-page abstract photography portfolio with a parallax hero section and a 64-photo gallery, all hotlinked from Unsplash.
 
 **Live site:** https://lauralegro.github.io/abstract-art-portfolio/
 
